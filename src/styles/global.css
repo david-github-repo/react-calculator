@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Bricolage Grotesque', sans-serif;
+  }
+}
+
+@layer components {
+  .operation-btn {
+    @apply w-full rounded-md border border-slate-300 bg-slate-100 px-4 py-2 transition-all duration-300 hover:border-slate-400 active:scale-95 disabled:opacity-50;
+  }
+
+  .clear-btn {
+    @apply operation-btn col-span-2 border-red-700 bg-red-600 text-red-100 hover:border-red-800 hover:bg-red-700;
+  }
+}
